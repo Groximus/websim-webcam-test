@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Webcam Test</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <header class="panel-header">
+        <h1>Webcam Test</h1>
+      </header>
+
+      <section class="controls">
+        <label class="field">
+          <span class="field-label">Camera ID</span>
+          <input
+            id="cameraIdInput"
+            class="field-input"
+            type="text"
+            placeholder="Enter camera ID"
+          />
+        </label>
+
+        <label class="field">
+          <span class="field-label">API Key</span>
+          <input
+            id="apiKeyInput"
+            class="field-input"
+            type="password"
+            placeholder="Use default or paste your own"
+          />
+        </label>
+
+        <button id="loadBtn" class="btn">Load Webcam</button>
+      </section>
+
+      <section class="status" id="status"></section>
+
+      <section class="viewer">
+        <img id="camImage" alt="Webcam stream will appear here" />
+      </section>
+    </section>
+  </main>
+
+  <script src="main.js" type="module"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
